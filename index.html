@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe - Time Based</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>Tic Tac Toe</h1>
+    <div id="player-info">
+      <label for="playerName">Enter your name:</label>
+      <input type="text" id="playerName" placeholder="Or leave blank for a fun name" />
+      <button onclick="startGame()">Start Game</button>
+    </div>
+    <div id="game" class="hidden">
+      <div id="status"></div>
+      <div class="board" id="board"></div>
+      <div class="timer">
+        <svg>
+          <circle r="30" cx="35" cy="35"></circle>
+          <circle id="countdown" r="30" cx="35" cy="35"></circle>
+        </svg>
+        <span id="time">10</span>
+      </div>
+      <button onclick="restartGame()">Restart</button>
+    </div>
+    <div id="result" class="hidden"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
